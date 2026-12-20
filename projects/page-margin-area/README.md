@@ -1,0 +1,11 @@
+# Printable Area
+
+Find usable rectangular print area.
+
+Open index.html to calculate interactively, or run the equivalent Python implementation using Python 3.
+
+```sh
+python3 main.py 210 297 10
+```
+
+Expected output: 52630. [Play online](https://bishoyisantosh.github.io/project-collection/mixed/page-margin-area/)
